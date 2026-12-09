@@ -1,12 +1,17 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Train together on Cadence</title><meta property="og:title" content="Train together on Cadence"><meta property="og:description" content="Join my marathon plan. See each other's week."><meta property="og:image" content="https://cfeiler15.github.io/cadence-site/invite.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#DC1C3A"><style>
-*{box-sizing:border-box}html,body{margin:0;height:100%}
-body{background:#DC1C3A;color:#fff;font:500 19px/1.4 -apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}html{background:#DC1C3A}html,body{margin:0;height:100%}
+body{background:#DC1C3A;color:#fff;font:500 19px/1.4 -apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-align:center}
 main{max-width:480px;min-height:100%;min-height:100dvh;margin:0 auto;padding:28px 26px 24px;display:flex;flex-direction:column}
-.w{display:flex;align-items:center;gap:10px;font-size:28px;font-weight:700;letter-spacing:-.5px}
-.w i{width:28px;height:28px;background:#fff;-webkit-mask:url(mark.png) center/contain no-repeat;mask:url(mark.png) center/contain no-repeat}
-h1{font-size:42px;line-height:1.12;font-weight:500;letter-spacing:-.5px;margin:56px 0 16px}
+.w{display:flex;align-items:center;justify-content:center;gap:9px;font-size:24px;font-weight:700;letter-spacing:-.4px}
+.w i{width:24px;height:24px;background:#fff;-webkit-mask:url(mark.png) center/contain no-repeat;mask:url(mark.png) center/contain no-repeat}
+.f{display:flex;justify-content:center;margin-top:64px}
+.f b{width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;border:3px solid #DC1C3A;box-sizing:content-box}
+.f b:first-child{background:#000;color:#fff;z-index:1}
+.f b:last-child{background:#fff;color:#DC1C3A;margin-left:-14px}
+.f b i{width:34px;height:34px;background:#fff;-webkit-mask:url(mark.png) center/contain no-repeat;mask:url(mark.png) center/contain no-repeat}
+h1{font-size:38px;line-height:1.12;font-weight:700;letter-spacing:-.5px;margin:22px 0 12px}
 p{margin:0;opacity:.75}
 .s{flex:1;min-height:40px}
-a.b{display:block;background:#fff;color:#DC1C3A;text-decoration:none;text-align:center;font-weight:600;font-size:19px;line-height:62px;border-radius:31px;margin-bottom:16px}
-.n{font-size:15px;text-align:center}
-</style></head><body><main><div class="w"><i></i>cadence</div><h1>You're invited<br>to train together</h1><p>Cadence is a simple marathon training plan. You'll be in each other's Top 8 and see each other's week.</p><div class="s"></div><a class="b" id="open" href="#">Join in Cadence</a><p class="n">No app yet? The button opens the App Store. Open Cadence after it installs and allow the paste.</p></main><script>var c=(new URLSearchParams(location.search).get("c")||"").replace(/[^a-z0-9]/gi,"").slice(0,40);var b=document.getElementById("open");b.href="cadence://join?c="+c;b.addEventListener("click",function(){try{navigator.clipboard.writeText(location.origin+location.pathname+"?c="+c)}catch(e){}setTimeout(function(){if(!document.hidden)location.href="https://apps.apple.com/app/id6844419825"},1500)});</script></body></html>
+a.b{display:block;background:#fff;color:#DC1C3A;text-decoration:none;font-weight:600;font-size:19px;line-height:62px;border-radius:31px;margin-bottom:16px}
+.n{font-size:15px}
+</style></head><body><main><div class="w"><i></i>cadence</div><div class="f"><b id="a"><i></i></b><b>YOU</b></div><h1 id="h">You're invited<br>to train together</h1><p>See each other's week and keep each other going.</p><div class="s"></div><a class="b" id="open" href="#">Join in Cadence</a><p class="n">No app yet? The button opens the App Store. Open Cadence after it installs and allow the paste.</p></main><script>var n="";try{n=decodeURIComponent(location.hash.slice(1))}catch(e){}n=n.replace(/[<>&"]/g,"").trim().slice(0,24);if(n){document.getElementById("a").textContent=n.slice(0,2).toUpperCase();document.getElementById("h").innerHTML="";var h=document.getElementById("h");h.appendChild(document.createTextNode(n+" invited you"));h.appendChild(document.createElement("br"));h.appendChild(document.createTextNode("to train together"))}var c=(new URLSearchParams(location.search).get("c")||"").replace(/[^a-z0-9]/gi,"").slice(0,40);var b=document.getElementById("open");b.href="cadence://join?c="+c;b.addEventListener("click",function(){try{navigator.clipboard.writeText(location.origin+location.pathname+"?c="+c)}catch(e){}setTimeout(function(){if(!document.hidden)location.href="https://apps.apple.com/app/id6844419825"},1500)});</script></body></html>
